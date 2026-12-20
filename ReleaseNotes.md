@@ -1,3 +1,10 @@
+# 1.4.5
+
+Just a small update of the OpenMPT library, fixing a few security and playback bugs.
+
+- updated to libopenmpt-0.8.11; for details, see [here](https://lib.openmpt.org/libopenmpt/2026/10/31/security-updates-0.8.10-0.7.22-0.6.31/) and [here](https://lib.openmpt.org/libopenmpt/2026/12/20/security-updates-0.8.11-0.7.23-0.6.32-0.5.45-0.4.57/)
+
+
 # 1.4.4
 
 A tiny update that only consists of library upgrades and a small (but kinda important) bugfix.
