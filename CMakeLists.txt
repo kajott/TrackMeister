@@ -19,7 +19,7 @@ set (CMAKE_CXX_STANDARD 17)
 # ensure we have a working SDL2 library; on Win32, bootstrap it ourselves
 if (WIN32)
     # first, download the sources
-    set (SDL2_VERSION 2.28.5)
+    set (SDL2_VERSION 2.32.10)
     set (SDL2_DIR "${CMAKE_CURRENT_LIST_DIR}/external/SDL2-${SDL2_VERSION}")
     if (NOT EXISTS "${SDL2_DIR}/src")
         message (STATUS "${SDL2_DIR} does not exist")
@@ -30,7 +30,7 @@ if (WIN32)
             file (DOWNLOAD "http://www.libsdl.org/release/${SDL2_ZIPFILE}" "${SDL2_ARCHIVE}")
         endif ()
         message (STATUS "unpacking SDL sources ...")
-        execute_process (COMMAND powershell Expand-Archive "${SDL2_ARCHIVE}" -DestinationPath "${CMAKE_CURRENT_LIST_DIR}/external")
+        execute_process (COMMAND powershell Expand-Archive "${SDL2_ARCHIVE}" "${CMAKE_CURRENT_LIST_DIR}/external")
     endif ()
     # set options for a minimal static SDL2 build
     foreach (disable_
